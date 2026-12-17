@@ -9,9 +9,7 @@
 name: Patrol on LambdaTest
 
 on:
-  workflow_dispatch:
-  push:
-    branches: [main]
+  workflow_dispatch:   # run manually from the Actions tab once the secrets are set
 
 env:
   FLUTTER_VERSION: "3.50.2"
