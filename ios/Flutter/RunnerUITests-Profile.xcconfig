@@ -1,0 +1,4 @@
+// RunnerUITests base config: Pods (patrol + app pods via inherit! :complete)
+// plus Generated.xcconfig (FLUTTER_ROOT etc. for the xcode_backend phases).
+#include? "Pods/Target Support Files/Pods-Runner-RunnerUITests/Pods-Runner-RunnerUITests.profile.xcconfig"
+#include "Generated.xcconfig"
